@@ -120,8 +120,8 @@ class TaildropShareActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         window.setHideOverlayWindows(true) // nothing drawn over the device list or its tap
         enableEdgeToEdge(
-            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
-            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+            statusBarStyle = SystemBarStyle.auto(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.auto(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
         )
         super.onCreate(savedInstanceState)
         Onboarding.init(this)
